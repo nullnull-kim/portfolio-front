@@ -1,11 +1,4 @@
-<script setup lang="ts"></script>
-
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <!-- 라우터가 매칭한 컴포넌트를 여기서 렌더링 -->
+  <router-view />
 </template>
-
-<style scoped></style>
